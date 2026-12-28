@@ -1,0 +1,77 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Version>0.9.55</Version>
+    <Deterministic>true</Deterministic>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <GameManagedDir>$(MSBuildThisFileDirectory)../../test-game/Circuit Superstars/circuit-superstars_Data/Managed</GameManagedDir>
+    <BepInExCoreDir>$(MSBuildThisFileDirectory)../../tools/bepinex/BepInEx/core</BepInExCoreDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(SteamMenu)' == 'true'">
+    <DefineConstants>$(DefineConstants);EXPAND_MENU</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(SteamMenu)' == 'true'">
+    <Compile Include="../SteamMenu/CseSwitch.cs" Link="SteamMenu/CseSwitch.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../AI/RaceTraceWriter.cs" Link="RaceTraceWriter.cs" />
+    <Compile Include="../AI/CircuitDifficulty.cs" Link="CircuitDifficulty.cs" />
+    <Compile Include="../../tests/ChampionshipTeams/ChampionshipServerChecks.cs" Link="Probes/ChampionshipServerChecks.cs" />
+    <Compile Include="../../tests/ChampionshipTeams/ChampionshipResultsChecks.cs" Link="Probes/ChampionshipResultsChecks.cs" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(DrivingCameraChecks)' == 'true'">
+    <DefineConstants>$(DefineConstants);CSE_GAME_CAMERA_CHECKS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(DrivingCameraChecks)' == 'true'">
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime"><HintPath>$(GameManagedDir)/Unity.RenderPipelines.Universal.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime"><HintPath>$(GameManagedDir)/Unity.RenderPipelines.Core.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="CircuitSuperExpand.RuntimeIntegration"><HintPath>../../build/runtime/CircuitSuperExpand.RuntimeIntegration.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="CircuitSuperExpand.TrackFormat"><HintPath>../../build/runtime/CircuitSuperExpand.TrackFormat.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.Addressables"><HintPath>$(GameManagedDir)/Unity.Addressables.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.ResourceManager"><HintPath>$(GameManagedDir)/Unity.ResourceManager.dll</HintPath><Private>false</Private></Reference>
+    <Compile Include="../../tests/DrivingCameraUnity/DrivingCameraNativeChecks.cs" Link="Diagnostics/DrivingCameraNativeChecks.cs" />
+    <Compile Include="../../tests/DrivingCameraUnity/DrivingCameraGameRunner.cs" Link="Diagnostics/DrivingCameraGameRunner.cs" />
+    <Compile Include="../../tests/DrivingCameraUnity/DrivingCameraRenderChecks.cs" Link="Diagnostics/DrivingCameraRenderChecks.cs" />
+    <Compile Include="../../tests/DrivingCameraUnity/CircuitPreviewCapture.cs" Link="Diagnostics/CircuitPreviewCapture.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../handling/fields.json" LogicalName="CircuitSuperExpand.HandlingFields.json" />
+    <EmbeddedResource Include="../../assets/startup/stef-games.png" LogicalName="CircuitSuperExpand.Startup.StefGames.png" />
+    <EmbeddedResource Include="../../assets/startup/stef-games-announcer.wav" LogicalName="CircuitSuperExpand.Startup.StefGames.wav" />
+    <EmbeddedResource Include="../../assets/vehicle-horns/twin.wav" LogicalName="CircuitSuperExpand.Horns.twin.wav" />
+    <EmbeddedResource Include="../../assets/vehicle-horns/cucaracha.wav" LogicalName="CircuitSuperExpand.Horns.cucaracha.wav" />
+    <PackageReference Include="Newtonsoft.Json" Version="[13.0.3]" />
+    <Reference Include="BepInEx"><HintPath>$(BepInExCoreDir)/BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCoreDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GameManagedDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FMODUnity"><HintPath>$(GameManagedDir)/FMODUnity.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="PlayFab"><HintPath>$(GameManagedDir)/PlayFab.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FireCore"><HintPath>$(GameManagedDir)/FireCore.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FireUI"><HintPath>$(GameManagedDir)/FireUI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="I2Localization"><HintPath>$(GameManagedDir)/I2Localization.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Cinemachine"><HintPath>$(GameManagedDir)/Cinemachine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Mirror"><HintPath>$(GameManagedDir)/Mirror.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Mirror.Components"><HintPath>$(GameManagedDir)/Mirror.Components.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ProceduralUIImage"><HintPath>$(GameManagedDir)/ProceduralUIImage.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="kcp2k"><HintPath>$(GameManagedDir)/kcp2k.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Rewired_Core"><HintPath>$(GameManagedDir)/Rewired_Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Steamworks.NET"><HintPath>$(GameManagedDir)/Steamworks.NET.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(GameManagedDir)/Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameManagedDir)/UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManagedDir)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AnimationModule"><HintPath>$(GameManagedDir)/UnityEngine.AnimationModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.DirectorModule"><HintPath>$(GameManagedDir)/UnityEngine.DirectorModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(GameManagedDir)/UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameManagedDir)/UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.Mathematics"><HintPath>$(GameManagedDir)/Unity.Mathematics.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(GameManagedDir)/UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(GameManagedDir)/UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule"><HintPath>$(GameManagedDir)/UnityEngine.ParticleSystemModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ProfilerModule"><HintPath>$(GameManagedDir)/UnityEngine.ProfilerModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(GameManagedDir)/UnityEngine.IMGUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(GameManagedDir)/UnityEngine.InputLegacyModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameManagedDir)/UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule"><HintPath>$(GameManagedDir)/UnityEngine.JSONSerializeModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

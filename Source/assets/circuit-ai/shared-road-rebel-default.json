@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": 1,
+  "presetId": "road-rebel-native-shared-v1",
+  "vehicle": "touring-road-rebel",
+  "handlingSha256": "vanilla",
+  "routes": [
+    {
+      "track": "cse.interlagos",
+      "pathIndex": 0,
+      "contentSha256": "f63664efadcb69106521ca807862c34d5a588d1dd7a5ff62b5fae6518a8b9a6b",
+      "layoutSha256": "e8906d1cc6b89b677d97bd018f2b8a3d96573a26eaa8ee89aca5f68f920b88c3",
+      "referenceSha256": "5fbcd158d6928f9912bd6c0519e2846db4946c1b5ab9ab69f5c4939649d7889d",
+      "sourceRun": "727c4f5dca424f19915c4c25c423d967",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "c072edaaa3f7208fdc90c062363868a30c37d192cf2b9fadf0c05fae9326fc7f",
+      "sourceLayoutSha256": "e8906d1cc6b89b677d97bd018f2b8a3d96573a26eaa8ee89aca5f68f920b88c3",
+      "validatedRun": "44cda73359d44134af591977e3e7b291",
+      "preferredLearnedLineBlend": 0.7,
+      "steeringPidScale": 0.7
+    },
+    {
+      "track": "cse.jmg-faenza",
+      "pathIndex": 0,
+      "contentSha256": "83436e27f83c5365d072ddc758c57c63cdba09c225c461e053bacb1de586b414",
+      "layoutSha256": "3684828f8c9ecb333fcdda838923ce16ec265c4ce6d40f91c2a190ceada93779",
+      "referenceSha256": "667affbea9a4dbac3e9bf68d2b027f50ad43a60d362e4905305eb9686125b6c5",
+      "sourceRun": "44ca8dd3924e423880b25c003443363a",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "0c9526719602262e45f19d9187282e360a0f950b21c4d6f8f5a2c5450749ff16",
+      "sourceLayoutSha256": "56a6f54a446c41e5cb54b71b46a8dd95165d55078fd71135a41fac0cc5dbcad7",
+      "validatedRun": "c4c7ea126d024069be8ea1f6b2e5a766",
+      "reviewedTargetLayouts": [
+        "207ca0e15d03db0e48891b85b18b2bcee1292260000934003bedcad642845014"
+      ],
+      "preferredLearnedLineBlend": 0.65,
+      "steeringPidScale": 1.0,
+      "status": "User accepted the clean 34.38198 s Road Rebel setup",
+      "useRoadRebelMotionAlignedPace": true,
+      "brakingMarginRegions": [
+        {
+          "start": 0.542,
+          "end": 0.574,
+          "metres": 8.0
+        }
+      ],
+      "learnedLineBlendBoostRegions": [
+        {
+          "start": 0.405,
+          "end": 0.465,
+          "extraBlend": 0.2
+        }
+      ],
+      "learnedLineOffsetRegions": [
+        {
+          "start": 0.414,
+          "end": 0.456,
+          "metres": -0.8
+        }
+      ]
+    },
+    {
+      "track": "cse.hockenheim",
+      "pathIndex": 0,
+      "contentSha256": "8bd7c5fb32bb54887b2a2d577a20113c531e29485895a4dec35afef905f4849f",
+      "layoutSha256": "f3e1125d7c57609122654339578b5ed3f94cd51bff04b49689fa7082b13efe42",
+      "referenceSha256": "24dc3532dfd80587e9f4a31a8fda1e1b16cafd71993b7471dfbd096d11c6d1d3",
+      "sourceRun": "6be7e4281e664f81a40515dc28663421",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "8bd7c5fb32bb54887b2a2d577a20113c531e29485895a4dec35afef905f4849f",
+      "sourceLayoutSha256": "f3e1125d7c57609122654339578b5ed3f94cd51bff04b49689fa7082b13efe42",
+      "validatedRun": "1325fb85185f42df961b8bbd32e1f910",
+      "preferredLearnedLineBlend": 0.5,
+      "steeringPidScale": 0.7
+    },
+    {
+      "track": "cse.buenos-aires",
+      "pathIndex": 0,
+      "contentSha256": "3edb9d9ba1ec8bb34a0e2258aa38a712cdf479152f32dd6fd4a55addd0c729ef",
+      "layoutSha256": "eed9374d629c43e1de9e297f17ffd73a0b9010d3aa367ed07b5274789fff8b4e",
+      "referenceSha256": "378a13baf7d56b9f7604376604b039bc4da8cff6bfc0d860236ce60c58448309",
+      "sourceRun": "e56e9c0e1727451694c89567a7df33f6",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "3edb9d9ba1ec8bb34a0e2258aa38a712cdf479152f32dd6fd4a55addd0c729ef",
+      "sourceLayoutSha256": "eed9374d629c43e1de9e297f17ffd73a0b9010d3aa367ed07b5274789fff8b4e",
+      "validatedRun": "16e91f436ecf4641a9989b6531deb782",
+      "preferredLearnedLineBlend": 0.65,
+      "steeringPidScale": 0.7
+    },
+    {
+      "track": "cse.barcelona",
+      "pathIndex": 0,
+      "contentSha256": "5996c18d3efa91415fa01abc9e433f13c63ea1e01cbd423f451867d76052ca15",
+      "layoutSha256": "d4e6b709c84d72c0309aeddcf397edb110086f0c35bc9638269b157a663302c0",
+      "referenceSha256": "2ff1655a5a697257c80adebaa914398643681b6195e415a70c90987dc977c7a6",
+      "sourceRun": "15e9000da7494f6b831d7e2fd0afa61d",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "b5124a7e0bf8ce1c0f8e64160a42cb942e5db5e37fddb7148390a804561612bd",
+      "sourceLayoutSha256": "d4e6b709c84d72c0309aeddcf397edb110086f0c35bc9638269b157a663302c0",
+      "validatedRun": "0ac9933a4b8e4cce905f15f0f4eaa30c",
+      "preferredLearnedLineBlend": 0.75,
+      "steeringPidScale": 0.7,
+      "additionalSteeringPreviewRegions": [
+        {
+          "start": 0.13,
+          "end": 0.22,
+          "seconds": 0.25,
+          "maximumDistance": 7.0
+        },
+        {
+          "start": 0.475,
+          "end": 0.57,
+          "seconds": 0.25,
+          "maximumDistance": 7.0
+        }
+      ],
+      "brakingMarginRegions": [
+        {
+          "start": 0.69,
+          "end": 0.74,
+          "metres": 8.5
+        }
+      ]
+    },
+    {
+      "track": "cse.indianapolis-road",
+      "pathIndex": 0,
+      "contentSha256": "30e0ffa33939119bdcf4008bfa67c0a3aed51fc2e20ebb1b5c90270b8b99c966",
+      "layoutSha256": "16fd5db637b9afa6c7e8c5180ea2546e4f9085ed63779a61700be9a4ea8290e9",
+      "referenceSha256": "31641deb8bab8d1ad557d1543040421b01331542753f702d4f7da3cebb1f5389",
+      "sourceRun": "d252fdb9f8ea4647a5707f796340bb60",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "bd3f014bac69a423ab6105874fdf7f40e7a91d0270ebd4dc6a852ec56972bfb8",
+      "sourceLayoutSha256": "16fd5db637b9afa6c7e8c5180ea2546e4f9085ed63779a61700be9a4ea8290e9",
+      "validatedRun": "75eb162e54754e928941a3568b8e84b9",
+      "fittedLineSha256": "7a8358858ffba622c1dfd11ee418da2592dc9b26870f3f6782471189e7ff51f4",
+      "fittedSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [
+          {
+            "start": 0.175,
+            "end": 0.214,
+            "acceleration": 44
+          },
+          {
+            "start": 0.594,
+            "end": 0.661,
+            "acceleration": 50
+          },
+          {
+            "start": 0.818,
+            "end": 0.849,
+            "acceleration": 43
+          }
+        ],
+        "plannedSpeedAlignmentRegions": [
+          {
+            "start": 0.249,
+            "end": 0.272,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.522,
+            "end": 0.551,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.621,
+            "end": 0.639,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.761,
+            "end": 0.79,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.812,
+            "end": 0.849,
+            "tolerance": 2.5
+          }
+        ],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.0,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [
+          {
+            "start": 0.243,
+            "end": 0.295,
+            "seconds": 0.24,
+            "maximumDistance": 6.2
+          },
+          {
+            "start": 0.308,
+            "end": 0.347,
+            "seconds": 0.24,
+            "maximumDistance": 6.2
+          },
+          {
+            "start": 0.553,
+            "end": 0.604,
+            "seconds": 0.24,
+            "maximumDistance": 6.25
+          },
+          {
+            "start": 0.609,
+            "end": 0.67,
+            "seconds": 0.245,
+            "maximumDistance": 6.15
+          },
+          {
+            "start": 0.805,
+            "end": 0.834,
+            "seconds": 0.27,
+            "maximumDistance": 7.2
+          },
+          {
+            "start": 0.834,
+            "end": 0.862,
+            "seconds": 0.14,
+            "maximumDistance": 3.8
+          }
+        ],
+        "humanFullThrottleMatchDistance": 2.0,
+        "humanLiftBrakeMatchDistance": 2.0,
+        "humanFullThrottleBrakeRelease": 0.01,
+        "humanLiftBrakePaceScale": 0.97,
+        "matchHumanBrakingEnvelope": false,
+        "humanAccelerationPreviewSeconds": 0.0,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [
+          {
+            "start": 0.299,
+            "end": 0.352,
+            "scale": 0.61
+          },
+          {
+            "start": 0.555,
+            "end": 0.606,
+            "scale": 0.43
+          }
+        ],
+        "steeringPidScale": 0.72,
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": false,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": true,
+        "learnedLineRoadReserve": 2.0,
+        "learnedLineOffsetLimit": 2.5,
+        "learnedLineRegions": [
+          {
+            "start": 0.025,
+            "end": 0.246
+          },
+          {
+            "start": 0.306,
+            "end": 0.965
+          }
+        ],
+        "learnedLineBlendBoostRegions": [
+          {
+            "start": 0.548,
+            "end": 0.609,
+            "extraBlend": -0.16
+          }
+        ],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 0.86,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "useRoadRebelAdaptiveSteering": true,
+        "useRoadRebelMotionAlignedPace": true,
+        "learnedLineDelayRegions": [],
+        "approachLiftRegions": [
+          {
+            "start": 0.25,
+            "end": 0.2615,
+            "speed": 22.95
+          },
+          {
+            "start": 0.5165,
+            "end": 0.526,
+            "speed": 30.8
+          },
+          {
+            "start": 0.618,
+            "end": 0.626,
+            "speed": 26.55
+          },
+          {
+            "start": 0.7645,
+            "end": 0.7735,
+            "speed": 27.75
+          }
+        ],
+        "steeringDerivativeRegions": [
+          {
+            "start": 0.3355,
+            "end": 0.349,
+            "scale": 0.45
+          }
+        ]
+      }
+    },
+    {
+      "track": "cse.phillip-island",
+      "pathIndex": 0,
+      "contentSha256": "0af7abb3607756314a6a7a21b7039fa681300317cedfad6f57ec451404aa5b02",
+      "layoutSha256": "c4219909f73b4b82afdadc88f4f6aafa1aa0f88da34961ea461f043f94f76346",
+      "referenceSha256": "4a069ea8cd5e05bc65788b4c772ce46677795b79a4e815acd3dc4c153f7fe467",
+      "sourceRun": "31575a73b446482d91c6f1d472486766",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "0af7abb3607756314a6a7a21b7039fa681300317cedfad6f57ec451404aa5b02",
+      "sourceLayoutSha256": "c4219909f73b4b82afdadc88f4f6aafa1aa0f88da34961ea461f043f94f76346",
+      "validatedRun": "4a0e402aaa4646cfac8306745db671e5",
+      "fittedLineSha256": "03015ac54c70a3273fce66e3b59fcb8fc587162348af33694b9a00b5db90caa3",
+      "fittedSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [],
+        "plannedSpeedAlignmentRegions": [],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [
+          {
+            "start": 0.383,
+            "end": 0.42,
+            "metres": 14.0
+          },
+          {
+            "start": 0.722,
+            "end": 0.753,
+            "metres": 7.5
+          }
+        ],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.0,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [
+          {
+            "start": 0.386,
+            "end": 0.427,
+            "seconds": 0.25,
+            "maximumDistance": 7
+          },
+          {
+            "start": 0.721,
+            "end": 0.757,
+            "seconds": 0.28,
+            "maximumDistance": 7.5
+          }
+        ],
+        "humanFullThrottleMatchDistance": 2.0,
+        "humanLiftBrakeMatchDistance": 2.0,
+        "humanFullThrottleBrakeRelease": 0.01,
+        "humanLiftBrakePaceScale": 0.97,
+        "matchHumanBrakingEnvelope": false,
+        "humanAccelerationPreviewSeconds": 0.0,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [],
+        "steeringPidScale": 1.0,
+        "useRoadRebelAdaptiveSteering": true,
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0.0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": false,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": false,
+        "learnedLineRoadReserve": 1.35,
+        "learnedLineOffsetLimit": 2.5,
+        "learnedLineRegions": [],
+        "learnedLineBlendBoostRegions": [],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 1.0,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "ResolvedTrafficAggression": 1.0
+      }
+    },
+    {
+      "track": "cse.zandvoort",
+      "pathIndex": 0,
+      "contentSha256": "44f75cabb84488a1c0f47de9361527a5eee48f4395faa6e7ad8c8f1ff9565767",
+      "layoutSha256": "9cc14b4e3a1c582d034fda1cabce4ee4a0ae03fe4220c055b323533225ddcdd5",
+      "referenceSha256": "0bc085c6579cdfa2dd80a09309f598339f045b102ad550e974a248f0c0126733",
+      "sourceRun": "afd6f2e9e1ba4053bd4d7f57da35b983",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "fb092b406efcec0cf04822c6df7b2e1b2cec7ebf905d8d2f55f21d927b9de0cd",
+      "sourceLayoutSha256": "9cc14b4e3a1c582d034fda1cabce4ee4a0ae03fe4220c055b323533225ddcdd5",
+      "validatedRun": "c9821cc09a304c2cbc3ec6759cae2c0a",
+      "fittedLineSha256": "1fa1123c07fdf6a84748f77237b4e1f20699d0e173143d393e9ccaf16bebd645",
+      "fittedSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [],
+        "plannedSpeedAlignmentRegions": [],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [
+          {
+            "start": 0.055,
+            "end": 0.11,
+            "metres": 16.0
+          }
+        ],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.0,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [],
+        "humanFullThrottleMatchDistance": 2.0,
+        "humanLiftBrakeMatchDistance": 2.0,
+        "humanFullThrottleBrakeRelease": 0.01,
+        "humanLiftBrakePaceScale": 0.97,
+        "matchHumanBrakingEnvelope": false,
+        "humanAccelerationPreviewSeconds": 0.0,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [],
+        "steeringPidScale": 1.0,
+        "steeringDerivativeRegions": [],
+        "useRoadRebelAdaptiveSteering": false,
+        "useRoadRebelMotionAlignedPace": false,
+        "useRoadRebelLocalBrakeBlend": false,
+        "useRoadRebelSlideRelease": false,
+        "useRoadRebelYawSteering": false,
+        "useRoadRebelSmallAngleSteering": false,
+        "useRoadRebelApproachCoast": false,
+        "useRoadRebelSpatialSteering": false,
+        "roadRebelSpatialSteeringRegions": [],
+        "approachLiftRegions": [],
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0.0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": false,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": false,
+        "learnedLineRoadReserve": 1.35,
+        "learnedLineOffsetLimit": 1.5,
+        "learnedLineRegions": [
+          {
+            "start": 0.04,
+            "end": 0.155
+          }
+        ],
+        "learnedLineBlendBoostRegions": [],
+        "learnedLineDelayRegions": [],
+        "learnedLineOffsetRegions": [],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 1.0,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "ResolvedTrafficAggression": 1.0
+      }
+    },
+    {
+      "track": "cse.silverstone",
+      "pathIndex": 0,
+      "contentSha256": "d6a9149a3eb57955113741593d38f2ac07de562ef43ce65457216f8c35ebd5e0",
+      "layoutSha256": "3cb3f4e8adf3e16e94a3415fad5e06aeff16f44efea8d25c8a8b2180ea0e00d6",
+      "referenceSha256": "4eebaa61ed213d23784cd0b7c1c0fecd2dff5ccf976c7e8173a52b72c532be53",
+      "sourceRun": "1d2f49f68d0f4c8bb06cf08da0b741e6",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "d6a9149a3eb57955113741593d38f2ac07de562ef43ce65457216f8c35ebd5e0",
+      "sourceLayoutSha256": "3cb3f4e8adf3e16e94a3415fad5e06aeff16f44efea8d25c8a8b2180ea0e00d6",
+      "validatedRun": "963f5e5bfae4407ca2ccb29eefe62a71",
+      "fittedLineSha256": "91e10390484a3f61309b109147f543a24574d108715bd3fc693eb51de66b93eb",
+      "fittedSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [
+          {
+            "start": 0.025,
+            "end": 0.074,
+            "acceleration": 50.0
+          },
+          {
+            "start": 0.47,
+            "end": 0.705,
+            "acceleration": 50.0
+          }
+        ],
+        "plannedSpeedAlignmentRegions": [
+          {
+            "start": 0.033,
+            "end": 0.065,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.854,
+            "end": 0.887,
+            "tolerance": 2.5
+          }
+        ],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [
+          {
+            "start": 0.848,
+            "end": 0.878,
+            "metres": 7.5
+          }
+        ],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.0,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [
+          {
+            "start": 0.472,
+            "end": 0.518,
+            "seconds": 0.24,
+            "maximumDistance": 6.2
+          },
+          {
+            "start": 0.849,
+            "end": 0.875,
+            "seconds": 0.24,
+            "maximumDistance": 6.2
+          }
+        ],
+        "humanFullThrottleMatchDistance": 2.0,
+        "humanLiftBrakeMatchDistance": 2.0,
+        "humanFullThrottleBrakeRelease": 0.01,
+        "humanLiftBrakePaceScale": 0.97,
+        "matchHumanBrakingEnvelope": false,
+        "humanAccelerationPreviewSeconds": 0.0,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [
+          {
+            "start": 0.028,
+            "end": 0.094,
+            "scale": 0.65
+          },
+          {
+            "start": 0.851,
+            "end": 0.943,
+            "scale": 0.72
+          }
+        ],
+        "steeringPidScale": 0.72,
+        "steeringDerivativeRegions": [],
+        "useRoadRebelAdaptiveSteering": true,
+        "useRoadRebelMotionAlignedPace": true,
+        "useRoadRebelLocalBrakeBlend": true,
+        "useRoadRebelSlideRelease": true,
+        "useRoadRebelYawSteering": false,
+        "useRoadRebelSmallAngleSteering": false,
+        "useRoadRebelApproachCoast": false,
+        "useRoadRebelSpatialSteering": false,
+        "roadRebelSpatialSteeringRegions": [],
+        "approachLiftRegions": [
+          {
+            "start": 0.851,
+            "end": 0.866,
+            "speed": 24.8
+          }
+        ],
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0.0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": false,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": false,
+        "learnedLineRoadReserve": 1.35,
+        "learnedLineOffsetLimit": 2.5,
+        "learnedLineRegions": [],
+        "learnedLineBlendBoostRegions": [],
+        "learnedLineDelayRegions": [],
+        "learnedLineOffsetRegions": [],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 0.8,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "ResolvedTrafficAggression": 1.0
+      }
+    },
+    {
+      "track": "cse.hungaroring",
+      "pathIndex": 0,
+      "contentSha256": "61311e48219a302f10c19116fb7495e852333980c662fcb7a4f7ff3265b7156c",
+      "layoutSha256": "6c591a3b81ef35b950fdb8d44249cc5d794763868664a77b1b59b29dce6d58df",
+      "referenceSha256": "a878eaafeee3c7d395fc8d8250b79c336a7175577694a222da404b0434993c28",
+      "sourceRun": "a16846c7d6d948b7adf1879a4ec33a50",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "61311e48219a302f10c19116fb7495e852333980c662fcb7a4f7ff3265b7156c",
+      "sourceLayoutSha256": "6c591a3b81ef35b950fdb8d44249cc5d794763868664a77b1b59b29dce6d58df",
+      "validatedRun": "301f4fcf4b934a219ccd8557a543eff8",
+      "preferredLearnedLineBlend": 0.65,
+      "steeringPidScale": 1.0,
+      "status": "User accepted the 46.8146439 s Road Rebel setup",
+      "additionalSteeringPreviewRegions": [
+        {
+          "start": 0.092,
+          "end": 0.136,
+          "seconds": 0.25,
+          "maximumDistance": 7.0
+        },
+        {
+          "start": 0.196,
+          "end": 0.234,
+          "seconds": 0.25,
+          "maximumDistance": 7.0
+        }
+      ],
+      "brakingMarginRegions": [
+        {
+          "start": 0.096,
+          "end": 0.132,
+          "metres": 10.5
+        },
+        {
+          "start": 0.658,
+          "end": 0.696,
+          "metres": 8.5
+        }
+      ]
+    },
+    {
+      "track": "cse.road-america",
+      "pathIndex": 0,
+      "contentSha256": "24050e810f9566b82ac6c02ae8902a36a390a06902a398bd8b77b0fa470e9a4d",
+      "layoutSha256": "16d9e5977b39f4f96233347b492c52e91bfabf59e17d000f640d7260fa7214b0",
+      "referenceSha256": "f6508cf3eb42d60c3d3bff42e5bc235aa90a0ea5c4dfb683b986723f5ac155d4",
+      "sourceRun": "68a9806ff6064f3b84391cb9ad13e039",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "0a9db2ac418e681c98c001ae99ac2cb2cc198da53514885798ff4a2d5e41f450",
+      "sourceLayoutSha256": "644dddb6472cbb16c6288487ce0208f23444796e07514a1829d6451f8df93025",
+      "validatedRun": "1aba6d717b4c4226bbf319093fe80baa",
+      "preferredLearnedLineBlend": 0.75,
+      "measuredSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [
+          {
+            "start": 0.333,
+            "end": 0.38,
+            "acceleration": 42.0
+          },
+          {
+            "start": 0.39,
+            "end": 0.423,
+            "acceleration": 43.0
+          }
+        ],
+        "plannedSpeedAlignmentRegions": [
+          {
+            "start": 0.337,
+            "end": 0.379,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.392,
+            "end": 0.412,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.488,
+            "end": 0.511,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.775,
+            "end": 0.815,
+            "tolerance": 2.5
+          }
+        ],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.0,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [
+          {
+            "start": 0.345,
+            "end": 0.372,
+            "seconds": 0.09,
+            "maximumDistance": 2.6
+          },
+          {
+            "start": 0.382,
+            "end": 0.397,
+            "seconds": 0.33,
+            "maximumDistance": 7.4
+          },
+          {
+            "start": 0.397,
+            "end": 0.423,
+            "seconds": 0.11,
+            "maximumDistance": 2.8
+          }
+        ],
+        "humanFullThrottleMatchDistance": 2.0,
+        "humanLiftBrakeMatchDistance": 2.0,
+        "humanFullThrottleBrakeRelease": 0.01,
+        "humanLiftBrakePaceScale": 1.0,
+        "matchHumanBrakingEnvelope": true,
+        "humanAccelerationPreviewSeconds": 0.0,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [
+          {
+            "start": 0.352,
+            "end": 0.378,
+            "scale": 0.9
+          },
+          {
+            "start": 0.399,
+            "end": 0.423,
+            "scale": 0.9
+          },
+          {
+            "start": 0.426,
+            "end": 0.44,
+            "scale": 0.94
+          }
+        ],
+        "steeringPidScale": 1.0,
+        "steeringDerivativeRegions": [],
+        "useRoadRebelAdaptiveSteering": true,
+        "useRoadRebelMotionAlignedPace": true,
+        "useRoadRebelLocalBrakeBlend": true,
+        "useRoadRebelSlideRelease": true,
+        "useRoadRebelYawSteering": false,
+        "useRoadRebelSmallAngleSteering": false,
+        "useRoadRebelApproachCoast": false,
+        "roadRebelSlidePaceRegions": [],
+        "useRoadRebelSpatialSteering": false,
+        "roadRebelSpatialSteeringRegions": [],
+        "approachLiftRegions": [
+          {
+            "start": 0.332,
+            "end": 0.355,
+            "speed": 23.2
+          },
+          {
+            "start": 0.478,
+            "end": 0.493,
+            "speed": 27.4
+          },
+          {
+            "start": 0.767,
+            "end": 0.781,
+            "speed": 28.7
+          }
+        ],
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0.0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": false,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": false,
+        "learnedLineRoadReserve": 1.35,
+        "learnedLineOffsetLimit": 2.5,
+        "learnedLineRegions": [
+          {
+            "start": 0.07,
+            "end": 0.205
+          },
+          {
+            "start": 0.315,
+            "end": 0.435
+          },
+          {
+            "start": 0.615,
+            "end": 0.7
+          },
+          {
+            "start": 0.751,
+            "end": 0.831
+          },
+          {
+            "start": 0.865,
+            "end": 0.935
+          }
+        ],
+        "learnedLineBlendBoostRegions": [
+          {
+            "start": 0.315,
+            "end": 0.388,
+            "extraBlend": -0.1
+          },
+          {
+            "start": 0.751,
+            "end": 0.831,
+            "extraBlend": -0.21
+          }
+        ],
+        "learnedLineDelayRegions": [],
+        "learnedLineOffsetRegions": [
+          {
+            "start": 0.329,
+            "end": 0.363,
+            "metres": 0.8
+          },
+          {
+            "start": 0.363,
+            "end": 0.379,
+            "metres": 1.5
+          },
+          {
+            "start": 0.379,
+            "end": 0.407,
+            "metres": 0.7
+          },
+          {
+            "start": 0.407,
+            "end": 0.431,
+            "metres": -0.65
+          },
+          {
+            "start": 0.632,
+            "end": 0.666,
+            "metres": -0.55
+          },
+          {
+            "start": 0.815,
+            "end": 0.874,
+            "metres": -1.5
+          }
+        ],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 1.0,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "ResolvedTrafficAggression": 1.0
+      },
+      "paceReferenceSha256": "f88f92fdeffab2aa9992c0e4d0e0fc45fccf373a0b4e541a49bcf56c50d1fd1f",
+      "status": "User accepted the 44.2253647 s native Road Rebel setup"
+    },
+    {
+      "track": "cse.nurburgring-gp",
+      "pathIndex": 0,
+      "contentSha256": "a09483239610b34a7671ab5b5926392744f6e0590836b6fb4f43dacfb67d2cae",
+      "layoutSha256": "2061269737ae3b1cbc9a46ce394d39d10b0ea15f87e88dff41f9b645c06f72ac",
+      "referenceSha256": "457340fc5c07e8de1b95d344592e9160f218a6dc7db00ad2418ff4f9f80e4e0a",
+      "sourceRun": "57274c4f08a940cf8e8b15830500d5c8",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "7759912ecf6d2c07eae2098821428f37249c5d3104a0b08712ba4e4586de3b60",
+      "sourceLayoutSha256": "bcbdf445ecc8902a254b205c9c3381651cab23c054afc8de24d6877d9e56a643",
+      "validatedRun": "f0e79088adb940bcac0fdad0116295fc",
+      "steeringPidScale": 0.7,
+      "status": "User completed Nurburgring Road Rebel tuning; retained native-valid best 47.3130455 seconds; historical target unmet",
+      "fittedLineSha256": "f1b96c9c285594787abf3d3c2af5eca9f8241094bdfc7b42bc488a8567060b7e",
+      "fittedSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [
+          {
+            "start": 0.432,
+            "end": 0.641,
+            "acceleration": 44.0
+          },
+          {
+            "start": 0.845,
+            "end": 0.92,
+            "acceleration": 42.0
+          }
+        ],
+        "plannedSpeedAlignmentRegions": [
+          {
+            "start": 0.08,
+            "end": 0.122,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.286,
+            "end": 0.337,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.781,
+            "end": 0.831,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.869,
+            "end": 0.917,
+            "tolerance": 2.5
+          }
+        ],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [
+          {
+            "start": 0.066,
+            "end": 0.104,
+            "metres": 12.0
+          }
+        ],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.15,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [
+          {
+            "start": 0.078,
+            "end": 0.12,
+            "seconds": 0.27,
+            "maximumDistance": 7.0
+          }
+        ],
+        "humanFullThrottleMatchDistance": 2.0,
+        "humanLiftBrakeMatchDistance": 2.0,
+        "humanFullThrottleBrakeRelease": 0.01,
+        "humanLiftBrakePaceScale": 0.97,
+        "matchHumanBrakingEnvelope": false,
+        "humanAccelerationPreviewSeconds": 0.0,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [],
+        "steeringPidScale": 0.7,
+        "steeringDerivativeRegions": [
+          {
+            "start": 0.282,
+            "end": 0.309,
+            "scale": 0.4
+          }
+        ],
+        "useRoadRebelAdaptiveSteering": true,
+        "useRoadRebelMotionAlignedPace": true,
+        "useRoadRebelLocalBrakeBlend": true,
+        "useRoadRebelBodyEnvelopePace": true,
+        "useRoadRebelSlideRelease": false,
+        "useRoadRebelYawSteering": false,
+        "useRoadRebelSmallAngleSteering": false,
+        "useRoadRebelApproachCoast": false,
+        "useRoadRebelSpatialSteering": false,
+        "roadRebelSpatialSteeringRegions": [],
+        "approachLiftRegions": [],
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0.0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": false,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": true,
+        "learnedLineRoadReserve": 2.3,
+        "learnedLineOffsetLimit": 2.5,
+        "learnedLineRegions": [
+          {
+            "start": 0.0,
+            "end": 0.242
+          },
+          {
+            "start": 0.362,
+            "end": 0.745
+          },
+          {
+            "start": 0.795,
+            "end": 1.0
+          }
+        ],
+        "learnedLineBlendBoostRegions": [],
+        "learnedLineDelayRegions": [],
+        "learnedLineOffsetRegions": [
+          {
+            "start": 0.268,
+            "end": 0.302,
+            "metres": -1.2
+          },
+          {
+            "start": 0.302,
+            "end": 0.336,
+            "metres": 1.8
+          },
+          {
+            "start": 0.742,
+            "end": 0.769,
+            "metres": -0.7
+          },
+          {
+            "start": 0.809,
+            "end": 0.845,
+            "metres": -0.85
+          },
+          {
+            "start": 0.849,
+            "end": 0.883,
+            "metres": -1.05
+          }
+        ],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 0.8,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "ResolvedTrafficAggression": 1.0
+      }
+    },
+    {
+      "track": "cse.silverstone",
+      "pathIndex": 0,
+      "contentSha256": "4c9df781e6c78605a6bba7698e4441578cb7b2db4791e9e29bb3cb15563f38bf",
+      "layoutSha256": "028440ff4516e1911e5d85efa1141fbd3c3a539cb1e1219e690c1462cd414dea",
+      "referenceSha256": "4fd706fabccdd306929229368a878ec704d4b624a0bcd97eeeaabb4984393239",
+      "sourceRun": "8700ecd5e9c34561a6fdd22efa20a252",
+      "sourceVehicle": "touring-road-rebel",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "4c9df781e6c78605a6bba7698e4441578cb7b2db4791e9e29bb3cb15563f38bf",
+      "sourceLayoutSha256": "028440ff4516e1911e5d85efa1141fbd3c3a539cb1e1219e690c1462cd414dea",
+      "validatedRun": "ccb6a234bcf74b2a9f702eba098cd421",
+      "preferredLearnedLineBlend": 0.75,
+      "measuredSettings": {
+        "pacePercent": [
+          70.0,
+          80.0,
+          90.0,
+          95.0,
+          100.0
+        ],
+        "maximumSpeed": 40.0,
+        "allowHigherSpeed": false,
+        "lateralAcceleration": 38.0,
+        "lateralAccelerationRegions": [
+          {
+            "start": 0.025,
+            "end": 0.074,
+            "acceleration": 50.0
+          },
+          {
+            "start": 0.47,
+            "end": 0.705,
+            "acceleration": 50.0
+          }
+        ],
+        "plannedSpeedAlignmentRegions": [
+          {
+            "start": 0.033,
+            "end": 0.065,
+            "tolerance": 2.5
+          },
+          {
+            "start": 0.854,
+            "end": 0.887,
+            "tolerance": 2.5
+          }
+        ],
+        "brakingDeceleration": 16.0,
+        "acceleration": 8.0,
+        "brakingMargin": 1.0,
+        "brakingMarginRegions": [
+          {
+            "start": 0.848,
+            "end": 0.878,
+            "metres": 7.5
+          }
+        ],
+        "cornerSpeedPlanBlend": 1.0,
+        "useNativeCurveEnvelope": false,
+        "coastDeceleration": 5.0,
+        "coastThrottle": 0.0,
+        "steeringPreviewSeconds": 0.2,
+        "steeringPreviewMaximumDistance": 5.0,
+        "continuousSteeringPreview": true,
+        "forceAssistMultiplier": 1.0,
+        "forceAssistStart": 0.0,
+        "forceAssistEnd": 1.0,
+        "useRegionalSteeringPreview": false,
+        "regionalSteeringPreviewStart": 0.0,
+        "regionalSteeringPreviewEnd": 1.0,
+        "regionalSteeringPreviewSeconds": 0.15,
+        "additionalSteeringPreviewRegions": [
+          {
+            "start": 0.472,
+            "end": 0.518,
+            "seconds": 0.24,
+            "maximumDistance": 6.2
+          },
+          {
+            "start": 0.576,
+            "end": 0.642,
+            "seconds": 0.245,
+            "maximumDistance": 6.3
+          },
+          {
+            "start": 0.849,
+            "end": 0.875,
+            "seconds": 0.24,
+            "maximumDistance": 6.2
+          }
+        ],
+        "humanFullThrottleMatchDistance": 3.0,
+        "humanLiftBrakeMatchDistance": 2.5,
+        "humanFullThrottleBrakeRelease": 0.18,
+        "humanLiftBrakePaceScale": 1.0,
+        "matchHumanBrakingEnvelope": true,
+        "humanAccelerationPreviewSeconds": 0.2,
+        "learnedSteeringTangentScale": 1.0,
+        "steeringTangentRegions": [
+          {
+            "start": 0.028,
+            "end": 0.094,
+            "scale": 0.65
+          },
+          {
+            "start": 0.582,
+            "end": 0.639,
+            "scale": 0.65
+          },
+          {
+            "start": 0.851,
+            "end": 0.943,
+            "scale": 0.72
+          }
+        ],
+        "steeringPidScale": 0.7,
+        "steeringDerivativeRegions": [],
+        "useRoadRebelAdaptiveSteering": true,
+        "useRoadRebelMotionAlignedPace": true,
+        "useRoadRebelLocalBrakeBlend": true,
+        "useRoadRebelBodyEnvelopePace": false,
+        "useRoadRebelSlideRelease": true,
+        "useRoadRebelYawSteering": false,
+        "useRoadRebelSmallAngleSteering": false,
+        "useRoadRebelApproachCoast": false,
+        "useRoadRebelSpatialSteering": false,
+        "roadRebelSpatialSteeringRegions": [],
+        "approachLiftRegions": [
+          {
+            "start": 0.851,
+            "end": 0.866,
+            "speed": 24.8
+          }
+        ],
+        "useYawRateSteering": false,
+        "learnedFullThrottleSmoothing": 0.0,
+        "useQualifiedPaceFallbacks": false,
+        "useConquestHumanPaceGuide": false,
+        "useTightOffLineHumanPace": true,
+        "refineLearnedLineFit": true,
+        "extendLearnedLineFit": false,
+        "learnedLineRoadReserve": 1.35,
+        "learnedLineOffsetLimit": 2.5,
+        "learnedLineRegions": [],
+        "learnedLineBlendBoostRegions": [],
+        "learnedLineDelayRegions": [],
+        "learnedLineOffsetRegions": [],
+        "trafficCaution": 0.0,
+        "trafficLaneScale": 0.8,
+        "overrideTrafficAggression": false,
+        "trafficAggression": 1.0,
+        "disableDefensiveLine": false,
+        "referenceVehicle": null,
+        "referenceLapSeconds": 0.0,
+        "ResolvedTrafficAggression": 1.0
+      },
+      "paceReferenceSha256": "4fd706fabccdd306929229368a878ec704d4b624a0bcd97eeeaabb4984393239",
+      "status": "Silverstone Road Rebel accepted at native force 1: 45.13353 s versus 44.86850 s matching human lap, 0.26503 s gap; exact-setting repeat 45.18151 s; 8 valid flying laps across both races."
+    }
+  ]
+}

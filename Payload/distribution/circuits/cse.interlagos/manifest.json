@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 4,
+  "trackId": "cse.interlagos",
+  "displayName": "Interlagos",
+  "requiredRuntimeVersion": "0.29.175",
+  "gameBuild": "14824651",
+  "gameAssemblySha256": "f171fdbdf51ae449bb366e6e32a590ce6c1e7f0bce4a802a7b511fabf45e4dcd",
+  "unityVersion": "2020.3.40f1",
+  "contentFile": "track.json",
+  "contentSha256": "85c604b1baf5807ab2972c9d8e85f1f9335102a06c30413f1b1771aa1bd53c29",
+  "dependencies": []
+}

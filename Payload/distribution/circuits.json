@@ -1,0 +1,128 @@
+[
+  {
+    "trackId": "cse.barcelona",
+    "displayName": "Barcelona",
+    "contentSha256": "53dfe3235bf9ee379775eda0192594178a44668a0943539a43edd75f5a908a00",
+    "campaignAi": {
+      "gt-panther": 390,
+      "80s-gp-generic": 210
+    }
+  },
+  {
+    "trackId": "cse.buenos-aires",
+    "displayName": "Buenos Aires",
+    "contentSha256": "338297cd48c6259ec9868a6f86252e33ebd6ae9445f8104d16a931e27e38439e",
+    "campaignAi": {
+      "gt-panther": 424,
+      "80s-gp-generic": 214
+    }
+  },
+  {
+    "trackId": "cse.hockenheim",
+    "displayName": "Hockenheim",
+    "contentSha256": "73c801602996c064617ffcfd6118c2a4de8af37270b923fd6b56ed9496c5bf9a",
+    "campaignAi": {
+      "gt-panther": 471,
+      "80s-gp-generic": 209
+    }
+  },
+  {
+    "trackId": "cse.hungaroring",
+    "displayName": "Hungaroring",
+    "contentSha256": "ab91140459374c5d48775d51f20d4fe922f8ca5cff94c876f7cdb140c47d2f1e",
+    "campaignAi": {
+      "gt-panther": 489,
+      "80s-gp-generic": 231
+    }
+  },
+  {
+    "trackId": "cse.indianapolis-road",
+    "displayName": "Indianapolis Road",
+    "contentSha256": "da84e1723548bdc8deb782b7c1ca0748f82ace110873b6af87b9c04052b30f6f",
+    "campaignAi": {
+      "gt-panther": 430,
+      "80s-gp-generic": 206
+    }
+  },
+  {
+    "trackId": "cse.interlagos",
+    "displayName": "Interlagos",
+    "contentSha256": "85c604b1baf5807ab2972c9d8e85f1f9335102a06c30413f1b1771aa1bd53c29",
+    "campaignAi": {
+      "gt-panther": 445,
+      "80s-gp-generic": 210
+    }
+  },
+  {
+    "trackId": "cse.jmg-faenza",
+    "displayName": "JMG Faenza",
+    "contentSha256": "0b9353d5681e9b0dcb110ddc7959f582d3718d76ab668a55799ff61f9fa5d4f8",
+    "campaignAi": {
+      "gt-panther": 399,
+      "80s-gp-generic": 337
+    }
+  },
+  {
+    "trackId": "cse.nurburgring-gp",
+    "displayName": "Nurburgring GP",
+    "contentSha256": "84072eca9c3b1b703caa9b815e5e35bac6b5673d68b07580865210567acea858",
+    "campaignAi": {
+      "gt-panther": 499,
+      "80s-gp-generic": 236
+    }
+  },
+  {
+    "trackId": "cse.phillip-island",
+    "displayName": "Phillip Island",
+    "contentSha256": "a18f2b25d8187feba2ed8ae06a168fa74b23cb436885a987cbe3d06345c4aa00",
+    "campaignAi": {
+      "gt-panther": 418,
+      "80s-gp-generic": 219
+    }
+  },
+  {
+    "trackId": "cse.road-america",
+    "displayName": "Road America",
+    "contentSha256": "d134402f64faa729157d6254ab1037f72d88408fe2f231e34c9b0802c622c279",
+    "campaignAi": {
+      "gt-panther": 535,
+      "80s-gp-generic": 222
+    }
+  },
+  {
+    "trackId": "cse.silverstone",
+    "displayName": "Silverstone",
+    "contentSha256": "3e7678196df1ee1bb65c53f72a4148974326b89fa56c08ae712b20e572e52187",
+    "campaignAi": {
+      "gt-panther": 520,
+      "80s-gp-generic": 229
+    }
+  },
+  {
+    "trackId": "cse.monza-2",
+    "displayName": "Monza",
+    "contentSha256": "a4ff32dba94d5b7d9b5fc01f8dee2abf3e07aa207373bfb80c69edce6eb86918",
+    "campaignAi": {
+      "gt-panther": 397,
+      "80s-gp-generic": 400
+    }
+  },
+  {
+    "trackId": "cse.watkins-glen",
+    "displayName": "Watkins Glen",
+    "contentSha256": "63426fc300fa13da8c7d7512a8b48a27791a31cbe824e8142462f83b17bc9f44",
+    "campaignAi": {
+      "gt-panther": 482,
+      "80s-gp-generic": 217
+    }
+  },
+  {
+    "trackId": "cse.zandvoort",
+    "displayName": "Zandvoort",
+    "contentSha256": "ed5aa91ae1bd179952a66475f2b6b55ddf718b6e03325bbcc740045228f59207",
+    "campaignAi": {
+      "gt-panther": 441,
+      "80s-gp-generic": 217
+    }
+  }
+]

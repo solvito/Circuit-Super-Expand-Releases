@@ -1,0 +1,15 @@
+# Exact reviewed scenery revisions; content hashes and physical layout hashes remain unchanged.
+# Silverstone: only physical difference is Hamilton grandstand yaw, outside road/pit/vehicle envelopes. Evidence: build/silverstone-performance/scenery-compatibility-review.json
+# track	previous layout	scenery revision
+cse.silverstone	6c473c66037b3005badee4ee9fb4fb24451cc16b15494990072e1e9d3da8b5fd	5b6ac3c783ceba0bd04ef6b0422eb3dee6ba1ea8ec338cb72bdf50eee1245072
+# Pit garage rollout: only collider changes are campsite relocations outside the recovery area.
+cse.hockenheim	a366330a64f0965e884cb018bf85332edd5b5805e29e1b1466bd7d016c5266bf	f3e1125d7c57609122654339578b5ed3f94cd51bff04b49689fa7082b13efe42
+cse.indianapolis-road	ff92ad1dbff79fceadb514fcee064f0e859f11cbec2c21268806a56ef56d271a	16fd5db637b9afa6c7e8c5180ea2546e4f9085ed63779a61700be9a4ea8290e9
+cse.zandvoort	035d0ce41584805a3e93416773deafc6f82d2054ca9fc87e575d6915058650aa	9cc14b4e3a1c582d034fda1cabce4ee4a0ae03fe4220c055b323533225ddcdd5
+# Faenza: reviewed statue frontage and runoff wall edits preserve the road, pit, triggers and qualified swept car paths.
+cse.jmg-faenza	56a6f54a446c41e5cb54b71b46a8dd95165d55078fd71135a41fac0cc5dbcad7	af1853ae4f9bae4cc4fd377f8b59b3d96301ea108320b3143961d787cc4028be
+cse.jmg-faenza	af1853ae4f9bae4cc4fd377f8b59b3d96301ea108320b3143961d787cc4028be	3684828f8c9ecb333fcdda838923ce16ec265c4ce6d40f91c2a190ceada93779
+# Hockenheim: both positions of the main-straight grandstand collider clear the wall and recovery area. Evidence: build/hockenheim-grandstand-alignment/report.json
+cse.hockenheim	aa38f055be640d09332b24679c89eabfe6d5f53b7327e56814b3b64c7bd4880a	1bd56e12e98925818d3722aeb6108ff77029e9ad359950009339e8726ae78e0f
+# JMG Faenza: a one-to-one penalty group rename preserves collider membership and all driving data.
+cse.jmg-faenza	99a29f4572bf083aae569d6f62ff2bd82e37883da15f81e24f827b0eea42ed23	7e22913cefd614538a3f7bd51ba567fb4c921a67b14ddd2b86b07c6f609d965b

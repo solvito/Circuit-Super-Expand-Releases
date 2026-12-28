@@ -1,0 +1,63 @@
+Circuit Super Expand for Steam
+
+Install Circuit Superstars for Windows through Steam. Setup supports
+Steam build 14824651 and verifies the owned game files before importing them.
+
+Setup detects your Circuit Superstars folder from Steam's installation records
+and library folders. If it cannot find the game, right-click Circuit Superstars
+in Steam and choose Manage > Browse local files, then select that folder in Setup.
+Setup installs 14 custom circuits with Panther GT and Mantra setups.
+Expand uses its own game copy, profile and settings.
+
+Setup validates each circuit. Expand verifies the installed files at startup
+and reuses the geometry checks for matching circuits. For online races,
+all players should install the same release before the host creates a room.
+
+Driving telemetry is disabled in the installed game, including private Online
+races and the dedicated server.
+
+Close Circuit Superstars, Expand and the private server before setup. Setup preselects the
+folder used by the previous installer. If you installed from a patch ZIP,
+select that Expand folder in Setup. Allow about 3 GB of free space in addition
+to the installer files. Each installation builds fresh Expand client and private
+server copies and verifies all 14 circuits in both, even on a same-version repair.
+Setup keeps the shipped game files intact. Your saves, paint schemes, profiles
+and personal settings stay in place. Earlier circuits and unrecognised local
+game files are kept in the revisions folders outside the active games.
+
+Setup adds a removable BepInEx loader and menu plugin in the Steam game
+folder. Setup stops if it finds a conflicting loader. No Steam Launch Options
+command is needed. An older chooser command pointing at this same installation
+will pass through to the game.
+
+Press Play for Circuit Superstars in Steam. Select Load Circuit Super Expand
+in the top-right corner of the main menu. To return, leave any online room
+and select Unload Circuit Super Expand. F9 also switches editions at the main
+menu. Each switch restarts the game. Your next Play opens the last edition.
+Hold Shift while starting the game to return to the original edition.
+
+Open Online and select Host a race. Choose Steam Internet or Local LAN
+under Network, then Private or Public under Visibility. Click a choice or
+use up/down to move between rows and left/right to change the setting.
+Private rooms stay out of the browser.
+Share a code or invite a Steam friend. Public rooms show your driver name,
+first circuit, driver count and version in Browse public rooms. Guests can
+select Join room without a code. Everyone needs the same Expand release,
+game files, circuits and handling settings.
+
+After accepting an invitation, choose Join race in Expand. If the original
+game is already running, load Expand and use Online > Join with code.
+
+Choose Watch during a race to see live positions and standings. You enter
+the next available grid automatically. Locked teams reopen to new drivers
+after the podium. Reconnect retries your last guest room while the game is open.
+
+For Internet races, launch Expand from Steam Play on each PC. Steam discovery
+and relay racing are a preview pending a live two-PC test. For Local LAN,
+connect both PCs to the same network and check the suggested host address.
+The default game port is UDP 39777. Public LAN discovery uses UDP 39779.
+
+Before uninstalling, close both games and the private server. Setup removes
+its menu and loader files and keeps your imported copy and local data. If
+you previously pasted a chooser command into Steam for an older release,
+remove that old command before uninstalling. New installations need no edits.

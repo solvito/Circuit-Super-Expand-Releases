@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>CircuitSuperExpand.TrackFormat</AssemblyName>
+    <Version>0.3.0</Version>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="../../assets/circuit-ai/legacy-layouts.tsv" LogicalName="CircuitSuperExpand.LegacyLayouts" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../assets/circuit-ai/wall-height-compatible-layouts.tsv" LogicalName="CircuitSuperExpand.WallHeightLayouts" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../assets/circuit-ai/scenery-compatible-layouts.tsv" LogicalName="CircuitSuperExpand.SceneryLayouts" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../assets/circuit-ai/route-compatible-layouts.tsv" LogicalName="CircuitSuperExpand.RouteLayouts" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../assets/circuit-ai/kerb-compatible-layouts.tsv" LogicalName="CircuitSuperExpand.KerbLayouts" /></ItemGroup>
+</Project>

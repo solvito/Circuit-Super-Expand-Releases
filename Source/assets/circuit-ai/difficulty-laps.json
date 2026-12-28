@@ -1,0 +1,128 @@
+[
+  {
+    "track": "cse.barcelona",
+    "content": "6bcf4b787c3d1cd821b689db09d2442406c38072741bf50655f44e36168da6b2",
+    "path": 0,
+    "vehicle": "50s-gt-brusso",
+    "route": "4944b12e60f9773430e45f88bfad6e503da16ff809826d7f7de4d62c520682b4",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "2aba0e37028848efaa2210aef6d8b0c8",
+    "lap": 2,
+    "seconds": 43.0333672,
+    "limits": [
+      29.51903,
+      30.22913,
+      31.13249,
+      32.4587
+    ]
+  },
+  {
+    "track": "cse.buenos-aires",
+    "content": "effe3f26f50ffb75766ac31e83fd06dff458aff7bf8335a0e869afd0bb6c2c4d",
+    "path": 0,
+    "vehicle": "50s-gt-brusso",
+    "route": "b1f027a788baa9cfce67f37d8161e336b6845a9b38757aee4ff667ec8e6a3599",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "88b5858436cd4667bdf0af7df35dcd78",
+    "lap": 2,
+    "seconds": 42.6932,
+    "limits": [
+      29.87435,
+      30.41035,
+      31.05769,
+      31.92602
+    ]
+  },
+  {
+    "track": "cse.hockenheim",
+    "content": "6c0bdfa31a65a7c37c16b7d9c321ad4fe027fc7456b6ba049c6b0434764a2d23",
+    "path": 0,
+    "vehicle": "50s-gt-brusso",
+    "route": "a9eb0228d4abe15fa89e6b52baf5bd846beef5ed869ec682e7ecc6992dfee808",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "9c24c034949d46adba5a65bdde56f357",
+    "lap": 2,
+    "seconds": 41.8143425,
+    "limits": [
+      29.81378,
+      30.31731,
+      30.89178,
+      31.69107
+    ]
+  },
+  {
+    "track": "cse.hungaroring",
+    "content": "d758d34fd0320b8cd843127347dfa3269b5543a9bda4fa3a8030d94abde0fdc3",
+    "path": 0,
+    "vehicle": "50s-gt-brusso",
+    "route": "b6ec9d2eb8abf30f03b5bf6e9ec865615e02fe0015e2ac0cfa241483832ec2f0",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "26e9940de2a845918c74df9546e54cc6",
+    "lap": 3,
+    "seconds": 45.3629,
+    "limits": [
+      30.16605,
+      30.75857,
+      31.48267,
+      32.57006
+    ]
+  },
+  {
+    "track": "cse.indianapolis-road",
+    "content": "061f870836c8488227f4d9fd785e74952c99dda0eea8b519ef18fcbfbab6dc1d",
+    "path": 0,
+    "vehicle": "50s-gt-brusso",
+    "route": "c4bee02b8030ae9fe8427a20b9b426df8a1567a2310fa0a92dd6d8a745ffe16f",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "bf6a90068b974b4aaab0af97e62e9f4c",
+    "lap": 2,
+    "seconds": 38.7043953,
+    "limits": [
+      31.30182,
+      31.97946,
+      32.76036,
+      33.69119
+    ]
+  },
+  {
+    "track": "cse.jmg-faenza",
+    "content": "70212a37a3fb14246558bbc48f8dfb3d547cf97e244b5d9cd70542734901f755",
+    "path": 0,
+    "vehicle": "50s-gt-brusso",
+    "route": "1d1b3cadcb1fe87d8c7efb4a0073f7531daa1b6109893a26756eec600e20c32c",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "c6d74b5708fb45199a8494c418f8dcfa",
+    "lap": 3,
+    "seconds": 33.4018021,
+    "limits": [
+      28.87876,
+      29.43215,
+      30.09997,
+      30.98203
+    ]
+  },
+  {
+    "track": "cse.track.33e6f63aeff7",
+    "content": "87b9a4f5f1f68dd80905313133877640956f98ad55dbbd33ea196bb5d432e3c9",
+    "path": 0,
+    "vehicle": "gt-panther",
+    "route": "c52dcd7810a134d9297bc07b9ffb65453c547fca9e9c4bf46fd0a572fda195c4",
+    "handling": "vanilla",
+    "setup": "{\"wearMode\":0,\"wearCoefficients\":{\"tireWear\":0.0,\"fuelUse\":0.0,\"vehicleDamage\":0.0,\"environmentDamage\":0.0},\"geometricSlipStreamCoefficient\":0.0,\"standingsSlipStreamCoefficient\":0.0}",
+    "run": "3e6099896d284ccd9ce84f779c22465a",
+    "lap": 2,
+    "seconds": 12.3995361,
+    "limits": [
+      25.79009,
+      26.73165,
+      27.89459,
+      29.35921
+    ]
+  }
+]

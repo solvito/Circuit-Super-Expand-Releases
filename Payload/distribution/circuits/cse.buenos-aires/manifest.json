@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 4,
+  "trackId": "cse.buenos-aires",
+  "displayName": "Buenos Aires",
+  "requiredRuntimeVersion": "0.29.175",
+  "gameBuild": "14824651",
+  "gameAssemblySha256": "f171fdbdf51ae449bb366e6e32a590ce6c1e7f0bce4a802a7b511fabf45e4dcd",
+  "unityVersion": "2020.3.40f1",
+  "contentFile": "track.json",
+  "contentSha256": "338297cd48c6259ec9868a6f86252e33ebd6ae9445f8104d16a931e27e38439e",
+  "dependencies": []
+}

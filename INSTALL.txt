@@ -1,41 +1,66 @@
 Circuit Super Expand Beta 1.0.0
-Steam installation for Windows
+Install, load and unload the Steam mod
 
-Before you start
+What you need
 
-You need a 64-bit Windows PC, your own copy of Circuit Superstars installed
-through Steam (build 14824651), and about 3 GB of free space after download.
-Everyone joining a race should install the same version of Expand.
+Use 64-bit Windows 10 or 11 and your own Steam installation of Circuit
+Superstars, build 14824651. Allow at least 3 GB of free space in addition
+to the download. Everyone in an online room should use the same version.
 
 Install or update
 
-1. Open the Beta 1.0.0 release on GitHub. Under Assets, download
-   Circuit-Super-Expand-Beta-1.0.0.exe. You only need the EXE to install.
-2. Close Circuit Superstars, Expand and any private race server.
-3. Run the downloaded EXE. Keep the suggested Expand destination. For an
-   upgrade, use the same Expand folder as your previous installation.
-4. On the "Find Circuit Superstars in Steam" screen, confirm the original
-   game folder. To find it, right-click Circuit Superstars in your Steam
-   Library and choose Manage > Browse local files. Select that folder in
-   Setup. Keep the Expand destination separate from this Steam folder.
-5. Finish Setup and let it verify all 14 circuits. Setup adds a removable
-   menu option to the Steam game. Leave Steam Launch Options unchanged.
+1. Open the release page while signed in to GitHub with repository access.
+   https://github.com/solvito/Circuit-Super-Expand-Releases/releases/tag/v1.0.0-beta
+   Under Assets, download Circuit-Super-Expand-Beta-1.0.0.exe. You can also
+   use the installer you compiled by following COMPILE.txt.
+2. Before running the downloaded EXE, scan it with your antivirus. This
+   beta is unsigned. To check the published download, open PowerShell
+   in the download folder and run
 
-Start playing
+   Get-FileHash ".\Circuit-Super-Expand-Beta-1.0.0.exe" -Algorithm SHA256
 
-Press Play on Circuit Superstars in Steam. At the top right of the main
-menu, choose Load Circuit Super Expand. The game restarts in Expand.
-If Expand is already active, you can start racing.
+   Compare the result with the .exe.sha256 file on the release page.
+   Stop if they differ. This check identifies the release file. It cannot
+   establish whether software is safe. A local build has its own checksum.
+3. Close Circuit Superstars, Expand and any private race server.
+4. Run the installer. Keep the suggested Expand folder. If updating,
+   select the existing Expand folder. Keep it separate from the Steam
+   game folder.
+5. On "Find Circuit Superstars in Steam", confirm the original game
+   directory. To find it, right-click Circuit Superstars in your Steam
+   Library and choose Manage > Browse local files. Select that folder
+   in Setup.
+6. Finish Setup. It checks the original game and prepares 14 circuits
+   for both the client and private server. It adds a removable loader
+   and menu plugin to the Steam game folder. No launch options are needed.
 
-To play with friends, start through Steam on every PC. The host opens
-Online > Host a race, selects Steam Internet and Private, then shares the
-room code. Guests open Online > Join with code and enter that code.
+Load Expand
 
-To switch back, leave the online room and select Unload Circuit Super
-Expand at the main menu. F9 also switches editions at the main menu.
+1. In Steam, press Play on Circuit Superstars.
+2. At the top right of the main menu, select Load Circuit Super Expand.
+3. Wait for the game to restart. If Expand is already active, you can
+   start racing. Steam Play remembers the last edition you used.
 
-Troubleshooting
+Play online
 
-If Setup reports a conflicting loader, stop and check your existing mods
-before retrying. To repair missing circuits, close the game and server,
-then run the same installer again and use the same Expand destination.
+Start through Steam on every PC. The host opens Online > Host a race,
+selects Steam Internet and Private, then shares the code. Guests open
+Online > Join with code and enter it.
+
+Unload Expand and return to the original game
+
+1. Leave any online room and return to the main menu.
+2. Select Unload Circuit Super Expand. The game restarts in the original
+   edition. F9 also switches editions from the main menu.
+3. If you cannot reach the menu, hold Shift while starting the game
+   through Steam to return to the original edition.
+
+Repair or uninstall
+
+To repair the mod, close the game and server and rerun the installer in
+the same Expand folder. If Setup reports another loader, stop and check
+your existing mods before retrying.
+
+To remove the switch from Steam, close both editions and the server.
+In Windows Settings > Apps, uninstall Circuit Super Expand. The imported
+game copy and personal data are retained.

@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "presetId": "conquest-native-shared-v1",
+  "vehicle": "prototype-conquest",
+  "handlingSha256": "vanilla",
+  "settings": {
+    "pacePercent": [
+      70.0,
+      80.0,
+      90.0,
+      95.0,
+      100.0
+    ],
+    "maximumSpeed": 100.0,
+    "allowHigherSpeed": true,
+    "lateralAcceleration": 41.51,
+    "brakingDeceleration": 14.0,
+    "acceleration": 8.0,
+    "brakingMargin": 1.0,
+    "coastDeceleration": 8.0,
+    "coastThrottle": 0.0,
+    "steeringPreviewSeconds": 0.15,
+    "steeringPreviewMaximumDistance": 5.0,
+    "continuousSteeringPreview": true,
+    "forceAssistMultiplier": 1.0,
+    "forceAssistStart": 0.0,
+    "forceAssistEnd": 1.0,
+    "useRegionalSteeringPreview": false,
+    "regionalSteeringPreviewStart": 0.0,
+    "regionalSteeringPreviewEnd": 1.0,
+    "regionalSteeringPreviewSeconds": 0.15,
+    "additionalSteeringPreviewRegions": [],
+    "humanFullThrottleMatchDistance": 2.0,
+    "humanLiftBrakeMatchDistance": 2.0,
+    "humanFullThrottleBrakeRelease": 0.01,
+    "humanLiftBrakePaceScale": 0.97,
+    "matchHumanBrakingEnvelope": false,
+    "humanAccelerationPreviewSeconds": 0.0,
+    "learnedSteeringTangentScale": 1.0,
+    "steeringTangentRegions": [],
+    "steeringPidScale": 0.85,
+    "learnedFullThrottleSmoothing": 0.0,
+    "useQualifiedPaceFallbacks": false,
+    "useConquestHumanPaceGuide": false,
+    "useTightOffLineHumanPace": false,
+    "refineLearnedLineFit": true,
+    "extendLearnedLineFit": false,
+    "learnedLineRoadReserve": 1.55,
+    "learnedLineOffsetLimit": 2.5,
+    "trafficCaution": 0.0,
+    "trafficLaneScale": 1.0,
+    "overrideTrafficAggression": false,
+    "trafficAggression": 1.0,
+    "disableDefensiveLine": false,
+    "referenceVehicle": null,
+    "referenceLapSeconds": 0.0,
+    "ResolvedTrafficAggression": 1.0,
+    "cornerSpeedPlanBlend": 1,
+    "useYawRateSteering": false
+  },
+  "routes": [
+    {
+      "track": "cse.barcelona",
+      "contentSha256": "946b9c9985ec433a9aed089ac400e0d47a51e9e176d3211674e94f52c25ca9bd",
+      "layoutSha256": "d4e6b709c84d72c0309aeddcf397edb110086f0c35bc9638269b157a663302c0",
+      "pathIndex": 0,
+      "referenceSha256": "95a68d766b79777598b809cb5ea19fed98ea59e198af1305544b20eaa0edecec",
+      "sourceRun": "5cf171672dc04a6b858b5a0f57b13962",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.buenos-aires",
+      "contentSha256": "e4c9efec724eaf0ea8ce5d67bc828f7660c436d5a4ad70456c04eca7045c8d2e",
+      "layoutSha256": "eed9374d629c43e1de9e297f17ffd73a0b9010d3aa367ed07b5274789fff8b4e",
+      "pathIndex": 0,
+      "referenceSha256": "87954f171e5fe34a909d057ffb30af13e5499533d360f3f82c0931058254da12",
+      "sourceRun": "ce5af19dcd464d9394901ba4a4dc9b2a",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.hockenheim",
+      "contentSha256": "a0664caf8908e720e61fe3cbeb729ccdbd8feabbe8947ca82434fc8596b044f9",
+      "layoutSha256": "a366330a64f0965e884cb018bf85332edd5b5805e29e1b1466bd7d016c5266bf",
+      "pathIndex": 0,
+      "referenceSha256": "72f08dd1427c997da96c233ead35fa513cf0c1870e214269600a143a9b419199",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla",
+      "brakingMarginRegions": [
+        {
+          "start": 0.716,
+          "end": 0.768,
+          "metres": 8.5
+        }
+      ]
+    },
+    {
+      "track": "cse.hungaroring",
+      "contentSha256": "3354a384117cfff34acd987cc69c6b696128840b3d2e295dee81623dfdabe93e",
+      "layoutSha256": "6e5a38dea17a895e92fcd0064f08d0ed0647f105655e82222d98b761e231b4c6",
+      "pathIndex": 0,
+      "referenceSha256": "1ed55a9eeef1aa46d34d41ce96ed05918ab4e4b463e41f20b04675938d9286ee",
+      "sourceRun": "e385bb7ad96e4f59afcee2da69a03358",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "02ed9fd1e69b402ea22798869f26fd771875e895686c341c2648e91388c9e843",
+      "sourceLayoutSha256": "6e5a38dea17a895e92fcd0064f08d0ed0647f105655e82222d98b761e231b4c6",
+      "validatedRun": "cb9f267631b342f1a89648f9997d3f67",
+      "preferredLearnedLineBlend": 0.65,
+      "additionalSteeringPreviewRegions": [
+        {"start": 0.196, "end": 0.251, "seconds": 0.22, "maximumDistance": 7.25}
+      ]
+    },
+    {
+      "track": "cse.indianapolis-road",
+      "contentSha256": "ae97d4ebe0e3eb6c841bf8390bee28b6d427f405a8f530d4c63946360102b043",
+      "layoutSha256": "ff92ad1dbff79fceadb514fcee064f0e859f11cbec2c21268806a56ef56d271a",
+      "pathIndex": 0,
+      "referenceSha256": "cf98498c4436b7c4d5f9fbe5c95a5aa32932e00518da4bb9dc3eea921c78429b",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.interlagos",
+      "contentSha256": "9fa2d1d799e8f4a74d9ac9a5b0224631da1f6c7a5f3f0df8e61dbd734aee7d09",
+      "layoutSha256": "e8906d1cc6b89b677d97bd018f2b8a3d96573a26eaa8ee89aca5f68f920b88c3",
+      "pathIndex": 0,
+      "referenceSha256": "845609f02a5655f37f06c730467c131a2e49e8a9ba60c9e5a894dfd08f5e3367",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.jmg-faenza",
+      "contentSha256": "8ac6cb9c4916264031b66281529a41a78f63592913630612f67ea8d0d68124e9",
+      "layoutSha256": "56a6f54a446c41e5cb54b71b46a8dd95165d55078fd71135a41fac0cc5dbcad7",
+      "pathIndex": 0,
+      "referenceSha256": "70a58a34937ac1ae45ebe66aa687b1f4174bc120ff64acff24e8ab20cd9c54b9",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.nurburgring-gp",
+      "contentSha256": "54c8a6b45a86db3a9163a5af1b388b3d67a1d1efd52aea72f4cea3557b85ef95",
+      "layoutSha256": "bcbdf445ecc8902a254b205c9c3381651cab23c054afc8de24d6877d9e56a643",
+      "pathIndex": 0,
+      "referenceSha256": "f9ea978c2394fac8e9baf1e25cb2d5f1e7fd37807863eb36788b4f789e80451d",
+      "sourceRun": "e385bb7ad96e4f59afcee2da69a03358",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.nurburgring-gp",
+      "contentSha256": "0e396c239d798e21704600e0932c0e9fcedf312171dfdb3a483f6972ca867208",
+      "layoutSha256": "3f0cb58e72b461c85e763f45203f63df6c924b1a1729b67c5866ce94fab7d3b1",
+      "pathIndex": 0,
+      "referenceSha256": "f9ea978c2394fac8e9baf1e25cb2d5f1e7fd37807863eb36788b4f789e80451d",
+      "sourceRun": "e385bb7ad96e4f59afcee2da69a03358",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "54c8a6b45a86db3a9163a5af1b388b3d67a1d1efd52aea72f4cea3557b85ef95",
+      "sourceLayoutSha256": "bcbdf445ecc8902a254b205c9c3381651cab23c054afc8de24d6877d9e56a643",
+      "validatedRun": "493a1bd9438c481eb28dde69bf5f75a1",
+      "routeAuditSha256": "71e6de2d4327d208892c4a38af77e6addc8c4a289def24f1caef9fbdffa6413a",
+      "preferredLearnedLineBlend": 0.60,
+      "additionalSteeringPreviewRegions": [
+        {"start": 0.078, "end": 0.118, "seconds": 0.20, "maximumDistance": 6.25}
+      ],
+      "steeringTangentRegions": [
+        {"start": 0.119, "end": 0.166, "scale": 0.70}
+      ]
+    },
+    {
+      "track": "cse.phillip-island",
+      "contentSha256": "0af7abb3607756314a6a7a21b7039fa681300317cedfad6f57ec451404aa5b02",
+      "layoutSha256": "c4219909f73b4b82afdadc88f4f6aafa1aa0f88da34961ea461f043f94f76346",
+      "pathIndex": 0,
+      "referenceSha256": "37e71912aef83360e9afd04dda75935a4dbdeaa1ecbc784dc0ed4c8aa14c40b3",
+      "sourceRun": "db3e23a3a4114f8d8825b39d5cb26d52",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "2f3f9b2c2620e8cb4198b59a2f98303840350dd96eb2ef0937528e2cf12b2722",
+      "sourceLayoutSha256": "c4219909f73b4b82afdadc88f4f6aafa1aa0f88da34961ea461f043f94f76346",
+      "validatedRun": "4772897dec364bc781cdd61e1ecb700d",
+      "preferredLearnedLineBlend": 0.55,
+      "additionalSteeringPreviewRegions": [
+        {"start": 0.386, "end": 0.462, "seconds": 0.25, "maximumDistance": 7.25},
+        {"start": 0.649, "end": 0.707, "seconds": 0.23, "maximumDistance": 7.25}
+      ],
+      "brakingMarginRegions": [
+        {"start": 0.395, "end": 0.425, "metres": 8.0}
+      ]
+    },
+    {
+      "track": "cse.road-america",
+      "contentSha256": "1f2280a0e7047a99d272513994ef7a46e873cf36d03936f6863659667012f71d",
+      "layoutSha256": "644dddb6472cbb16c6288487ce0208f23444796e07514a1829d6451f8df93025",
+      "pathIndex": 0,
+      "plannedSpeedAlignmentRegions": [
+        {"start": 0.060, "end": 0.125, "tolerance": 2.5},
+        {"start": 0.140, "end": 0.205, "tolerance": 2.5},
+        {"start": 0.840, "end": 0.925, "tolerance": 2.5}
+      ],
+      "lateralAccelerationRegions": [
+        {"start": 0.470, "end": 0.535, "acceleration": 55.0}
+      ],
+      "referenceSha256": "71828e411cfb9384736cc17e71a1c243d89796c130349fd1759e51d1c12234f2",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.silverstone",
+      "contentSha256": "bceea0c3d4152b2f826fbefe0d0052ef3cdf1f576acba688a7c5ab744a400985",
+      "layoutSha256": "3cb3f4e8adf3e16e94a3415fad5e06aeff16f44efea8d25c8a8b2180ea0e00d6",
+      "pathIndex": 0,
+      "lateralAccelerationRegions": [
+        {"start": 0.475, "end": 0.700, "acceleration": 60.0},
+        {"start": 0.785, "end": 0.850, "acceleration": 60.0}
+      ],
+      "referenceSha256": "79e07c5b8071cf026b63df4c61995decd09021ad3ad8a3749d7ed84b71556245",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.track.20b4c410cb60",
+      "contentSha256": "72342cfc7750abc613d123e318d1c2a36e71dc307e9596abe7d17aaa6dd6ee82",
+      "layoutSha256": "95ff85a37256900f563e2031a36d8a76cc821a12d01d9c449539411088947773",
+      "pathIndex": 0,
+      "referenceSha256": "76eaf414bebe3d91dd7e684aac9b8e3eab2030bc989c6d99a6e246541b892326",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    },
+    {
+      "track": "cse.watkins-glen",
+      "contentSha256": "8698c637a47e57b7da78d21a7d04291cefc4f7fb9ec845429dbae11b1e4c0c6d",
+      "layoutSha256": "8a00f8ffe311ded6727b9e04139f2f375c94c2a004e28a16009e3a4670b0fcff",
+      "pathIndex": 0,
+      "referenceSha256": "7e73dc9257639560304d044c73216aa57e36fc6f4943d00b8d869ba90edeac37",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla",
+      "sourceContentSha256": "fe7b769947915b48b19754f4d178cfa6692bc6ad1836bf015e987bd746da402c",
+      "sourceLayoutSha256": "8a00f8ffe311ded6727b9e04139f2f375c94c2a004e28a16009e3a4670b0fcff",
+      "validatedRun": "5fea72abda6941398e4bad04d3321235",
+      "preferredLearnedLineBlend": 0.74,
+      "lateralAcceleration": 60.0,
+      "additionalSteeringPreviewRegions": [
+        {"start": 0.04, "end": 0.103, "seconds": 0.22, "maximumDistance": 7.25}
+      ],
+      "steeringTangentRegions": [
+        {"start": 0.435, "end": 0.512, "scale": 0.72}
+      ]
+    },
+    {
+      "track": "cse.zandvoort",
+      "contentSha256": "228637eccac5cc5c0bd151c3c64f07aa9dad6b2006ff1892647fb8032a68043a",
+      "layoutSha256": "035d0ce41584805a3e93416773deafc6f82d2054ca9fc87e575d6915058650aa",
+      "pathIndex": 0,
+      "referenceSha256": "59c47f1f508f133b24117ade5b33439de0459b6a3428ed0ace4bd207eaa919ee",
+      "sourceRun": "650b797bed69443aa6a1bc6289d6a435",
+      "sourceVehicle": "prototype-conquest",
+      "sourceHandling": "vanilla"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+Circuit Super Expand Beta 1.0.0
+Compile the Windows installer from GitHub
+
+If you just want to play, follow INSTALL.txt. Building is optional.
+
+1. Download the project
+
+   Open https://github.com/solvito/Circuit-Super-Expand-Releases
+   On the main branch choose Code > Download ZIP. Extract the whole ZIP
+   into a short local folder such as C:\CSE. Open the folder containing
+   build.py, Source and Payload. Keep all folders, including Payload\.venv.
+   You can also clone the main branch with Git.
+
+   For this beta, the release asset CSE-Beta-1.0.0-Build.zip contains
+   the same build inputs. The automatic "Source code" links under the
+   original release tag predate the build files. Use the named asset
+   or the main branch. The root EXE is optional and Git LFS is not
+   required to compile from the named archive.
+
+2. Prepare Windows
+
+   Use 64-bit Windows 10 or 11. Keep at least 3 GB free for the build,
+   plus space for the game and installation.
+
+   Install Circuit Superstars through Steam (build 14824651). In the
+   Steam Library, right-click it and choose Manage > Browse local files.
+   Copy the folder path that contains circuit-superstars.exe. The build
+   reads the installed game assemblies. It does not launch the game or
+   change the Steam folder.
+
+   Install these tools if needed.
+
+   Python 3.12 for Windows, including the py launcher
+   https://www.python.org/downloads/windows/
+
+   Microsoft .NET SDK 8.0.426 x64 (the exact SDK in Source\global.json)
+   https://dotnet.microsoft.com/download/dotnet/8.0
+
+   Inno Setup 6, tested with 6.7.4
+   https://jrsoftware.org/isdl.php
+
+   An internet connection to NuGet is required for uncached packages.
+
+3. Compile
+
+   Open PowerShell in the folder containing build.py. Adjust the two
+   quoted paths below to match your PC. Run the following as one line.
+
+   py -3.12 .\build.py --game "C:\Program Files (x86)\Steam\steamapps\common\Circuit Superstars" --iscc "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+
+   For a per-user Inno Setup installation, the compiler may be under
+   %LOCALAPPDATA%\Programs\Inno Setup 6. Use its full path. If dotnet
+   is outside PATH, add --dotnet "C:\Program Files\dotnet\dotnet.exe".
+
+4. Check the result
+
+   Look for "All rebuilt files match the published inventory" and
+   "Created" followed by the installer location.
+
+   out\Circuit Super Expand Beta 1.0.0.exe
+   out\Circuit Super Expand Beta 1.0.0.exe.sha256
+
+   The installer wrapper can differ between builds. Check its contents
+   using Payload\distribution\inventory.json. Each packaged file has
+   a path, byte count and SHA-256 hash. The installer itself has a
+   separate checksum. See INSTALL.txt to install, load and unload it.
+
+How to inspect the build
+
+Source\src contains the C# projects, including the racing AI. Source also
+contains their assets, the two compiled championship checks and the Inno
+Setup script in installer\Steam.iss. Payload contains the shipped files,
+including the scripts, third-party runtimes, licenses and 14 circuits.
+SHA256SUMS.txt covers the source, build script, guides and payload.
+
+build.py builds the six managed projects, compiles the circuit index and
+compares the new outputs with the published file hashes. It uses the
+packaged dependencies, assets and launcher scripts. It does not need the
+prebuilt Expand DLLs or the released EXE. Inno Setup packages the result.
+Scan the extracted folder and locally built installer before use.
+
+If a hash differs, check the SDK version and extract a fresh copy without
+changing line endings. If you deliberately edited the C# source, the
+--allow-changes option permits changed build outputs. Keep modified builds
+separate from the standard beta when testing multiplayer.

@@ -1,0 +1,10 @@
+{
+  "cornerSpeedPlanBlend": 1.0,
+  "lateralAcceleration": 38.0,
+  "brakingDeceleration": 16.0,
+  "coastDeceleration": 5.0,
+  "steeringPreviewSeconds": 0.2,
+  "continuousSteeringPreview": true,
+  "refineLearnedLineFit": true,
+  "forceAssistMultiplier": 1.0
+}

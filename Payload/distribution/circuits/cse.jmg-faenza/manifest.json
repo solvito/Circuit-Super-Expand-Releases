@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 4,
+  "trackId": "cse.jmg-faenza",
+  "displayName": "JMG Faenza",
+  "requiredRuntimeVersion": "0.29.175",
+  "gameBuild": "14824651",
+  "gameAssemblySha256": "f171fdbdf51ae449bb366e6e32a590ce6c1e7f0bce4a802a7b511fabf45e4dcd",
+  "unityVersion": "2020.3.40f1",
+  "contentFile": "track.json",
+  "contentSha256": "0b9353d5681e9b0dcb110ddc7959f582d3718d76ab668a55799ff61f9fa5d4f8",
+  "dependencies": []
+}

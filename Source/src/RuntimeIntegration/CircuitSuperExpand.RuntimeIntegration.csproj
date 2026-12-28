@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Version>0.29.11</Version>
+    <Deterministic>true</Deterministic>
+    <IntermediateOutputPath Condition="'$(EmbedPrivateDrivingTelemetry)' == 'true'">$(BaseIntermediateOutputPath)$(Configuration)/private-driving/</IntermediateOutputPath>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <GameManagedDir Condition="'$(GameManagedDir)' == ''">$(MSBuildThisFileDirectory)../../test-game/Circuit Superstars/circuit-superstars_Data/Managed</GameManagedDir>
+    <BepInExCoreDir Condition="'$(BepInExCoreDir)' == ''">$(MSBuildThisFileDirectory)../../tools/bepinex/BepInEx/core</BepInExCoreDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../AI/*.cs" Link="AI/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(CircuitIndex)" Condition="'$(CircuitIndex)' != ''" LogicalName="CircuitSuperExpand.ValidatedCircuits.bin" />
+    <EmbeddedResource Include="../../assets/lighting/originalground.bundle" LogicalName="CircuitSuperExpand.OriginalGround.bundle" />
+    <EmbeddedResource Include="../../assets/scenery/horizons/cse.*.png" LogicalName="CircuitSuperExpand.Horizon.%(Filename)%(Extension)" WithCulture="false" />
+    <EmbeddedResource Include="../../assets/scenery/exterior/cse.*.json" LogicalName="CircuitSuperExpand.Exterior.%(Filename)%(Extension)" WithCulture="false" />
+    <EmbeddedResource Include="../../unity/TrackEditor/Assets/Editor/TrackLightModels.json" LogicalName="CircuitSuperExpand.TrackLightModels.json" />
+    <EmbeddedResource Include="../../assets/circuit-ai/*.json;../../assets/circuit-ai/*.tsv" LogicalName="CircuitSuperExpand.CircuitAi.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../assets/circuit-ai/*.json.gz" Condition="'$(EmbedPrivateDrivingTelemetry)' == 'true'" LogicalName="CircuitSuperExpand.CircuitAi.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../assets/ai-presets/road-rebel-native.json" LogicalName="CircuitSuperExpand.CircuitAi.road-rebel-native.json" />
+    <EmbeddedResource Include="../../assets/circuit-previews/*.map.png;../../assets/circuit-previews/*.jpg" LogicalName="CircuitSuperExpand.Previews.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../assets/circuit-previews/maps.json" LogicalName="CircuitSuperExpand.Previews.maps.json" />
+    <PackageReference Include="Newtonsoft.Json" Version="[13.0.3]" />
+    <ProjectReference Include="../TrackFormat/CircuitSuperExpand.TrackFormat.csproj" />
+    <Reference Include="BepInEx"><HintPath>$(BepInExCoreDir)/BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GameManagedDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FMODUnity"><HintPath>$(GameManagedDir)/FMODUnity.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FireCore"><HintPath>$(GameManagedDir)/FireCore.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FireGameplay"><HintPath>$(GameManagedDir)/FireGameplay.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Cinemachine"><HintPath>$(GameManagedDir)/Cinemachine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="FireUI"><HintPath>$(GameManagedDir)/FireUI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Mirror"><HintPath>$(GameManagedDir)/Mirror.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ShapesRuntime"><HintPath>$(GameManagedDir)/ShapesRuntime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Steamworks.NET"><HintPath>$(GameManagedDir)/Steamworks.NET.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCoreDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameManagedDir)/UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AssetBundleModule"><HintPath>$(GameManagedDir)/UnityEngine.AssetBundleModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManagedDir)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(GameManagedDir)/UnityEngine.IMGUIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(GameManagedDir)/UnityEngine.ImageConversionModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(GameManagedDir)/UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(GameManagedDir)/Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(GameManagedDir)/UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule"><HintPath>$(GameManagedDir)/UnityEngine.JSONSerializeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameManagedDir)/UnityEngine.PhysicsModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.DirectorModule"><HintPath>$(GameManagedDir)/UnityEngine.DirectorModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TerrainModule"><HintPath>$(GameManagedDir)/UnityEngine.TerrainModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameManagedDir)/UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.Mathematics"><HintPath>$(GameManagedDir)/Unity.Mathematics.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

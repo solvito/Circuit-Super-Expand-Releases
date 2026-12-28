@@ -1,0 +1,2 @@
+App-local Microsoft Visual C++ Runtime x64 redistributables.
+Copyright Microsoft Corporation. All rights reserved.
