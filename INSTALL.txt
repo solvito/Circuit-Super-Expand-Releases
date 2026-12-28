@@ -1,0 +1,41 @@
+Circuit Super Expand Beta 1.0.0
+Steam installation for Windows
+
+Before you start
+
+You need a 64-bit Windows PC, your own copy of Circuit Superstars installed
+through Steam (build 14824651), and about 3 GB of free space after download.
+Everyone joining a race should install the same version of Expand.
+
+Install or update
+
+1. Open the Beta 1.0.0 release on GitHub. Under Assets, download
+   Circuit-Super-Expand-Beta-1.0.0.exe. You only need the EXE to install.
+2. Close Circuit Superstars, Expand and any private race server.
+3. Run the downloaded EXE. Keep the suggested Expand destination. For an
+   upgrade, use the same Expand folder as your previous installation.
+4. On the "Find Circuit Superstars in Steam" screen, confirm the original
+   game folder. To find it, right-click Circuit Superstars in your Steam
+   Library and choose Manage > Browse local files. Select that folder in
+   Setup. Keep the Expand destination separate from this Steam folder.
+5. Finish Setup and let it verify all 14 circuits. Setup adds a removable
+   menu option to the Steam game. Leave Steam Launch Options unchanged.
+
+Start playing
+
+Press Play on Circuit Superstars in Steam. At the top right of the main
+menu, choose Load Circuit Super Expand. The game restarts in Expand.
+If Expand is already active, you can start racing.
+
+To play with friends, start through Steam on every PC. The host opens
+Online > Host a race, selects Steam Internet and Private, then shares the
+room code. Guests open Online > Join with code and enter that code.
+
+To switch back, leave the online room and select Unload Circuit Super
+Expand at the main menu. F9 also switches editions at the main menu.
+
+Troubleshooting
+
+If Setup reports a conflicting loader, stop and check your existing mods
+before retrying. To repair missing circuits, close the game and server,
+then run the same installer again and use the same Expand destination.
